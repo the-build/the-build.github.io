@@ -132,17 +132,22 @@
     font-size: 0.95rem;
     display: block;
     overflow-x: auto;
+    border: 1px solid #8a8a8a;
 }
 
 .Article th,
 .Article td {
-    border: 1px solid color-mix(in srgb, var(--subtext-color) 55%, transparent);
-    padding: 0.5rem 0.75rem;
+    border: 1px solid #8a8a8a;
+    padding: 8px 12px;
     text-align: left;
     vertical-align: top;
 }
 
 .Article thead th {
-    background-color: var(--tertiary-color);
+    background-color: #2a2a2a;
     font-weight: 600;
+}
+
+.Article tbody tr:nth-child(even) td {
+    background-color: rgba(255, 255, 255, 0.04);
 }
