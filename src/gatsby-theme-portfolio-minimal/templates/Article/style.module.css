@@ -124,3 +124,25 @@
     font-size: 0.875rem;
     color: var(--subtext-color);
 }
+
+.Article table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+    display: block;
+    overflow-x: auto;
+}
+
+.Article th,
+.Article td {
+    border: 1px solid color-mix(in srgb, var(--subtext-color) 55%, transparent);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.Article thead th {
+    background-color: var(--tertiary-color);
+    font-weight: 600;
+}
